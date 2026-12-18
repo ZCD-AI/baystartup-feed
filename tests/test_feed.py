@@ -57,7 +57,10 @@ class FeedTest(unittest.TestCase):
         ics = out.read_bytes().decode("utf-8")
         out.unlink()
         self.assertIn("BEGIN:VCALENDAR", ics)
-        self.assertEqual(ics.count("BEGIN:VEVENT"), 1)  # nur das Online-Tutorial
+        import partner_termine
+        n_partner = len([t for t in partner_termine.TERMINE if dt.date.fromisoformat(t["datum"]) >= heute])
+        self.assertEqual(ics.count("BEGIN:VEVENT"), 1 + n_partner)  # Online-Tutorial + Partner-Termine
+        self.assertIn("UID:ihk-aim-info-20270202@zcd.digital", ics)
         self.assertIn("SUMMARY:Tutorial: Goodies oder Mitarbeiter-Benefits im Startup (online)", ics)
         self.assertIn("DTSTART:20261204T123000Z", ics)
         self.assertIn("UID:baystartup-3f025dccb2ef47749d30d665c11b469e@zcd.digital", ics)

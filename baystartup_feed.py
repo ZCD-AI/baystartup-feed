@@ -203,7 +203,7 @@ def ical_time(v) -> str:
     return ";VALUE=DATE:" + v.strftime("%Y%m%d")
 
 
-def baue_ics(events: list[dict]) -> str:
+def baue_ics(events: list[dict], zusatz: list[str] | None = None) -> str:
     now = dt.datetime.now(dt.timezone.utc).strftime("%Y%m%dT%H%M%SZ")
     z = [
         "BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Zukunft.Coburg.Digital//BayStartUP-Feed//DE",
@@ -219,6 +219,7 @@ def baue_ics(events: list[dict]) -> str:
         z += [f"SUMMARY:{esc(e['title'])}", f"LOCATION:{esc(e['location'])}",
               f"DESCRIPTION:{esc(e['description'])}", f"URL:{e['url']}",
               f"CATEGORIES:{esc(e['categories'])}", "END:VEVENT"]
+    z += zusatz or []  # Partner-Termine (partner_termine.py), siehe README
     z.append("END:VCALENDAR")
     return "\r\n".join(fold(l) for l in z) + "\r\n"
 
@@ -280,7 +281,9 @@ def main(heute: dt.date | None = None) -> int:
     events.sort(key=lambda e: e["start"] if isinstance(e["start"], dt.datetime)
                 else dt.datetime.combine(e["start"], dt.time(), TZ))
     AUSGABE.parent.mkdir(parents=True, exist_ok=True)
-    AUSGABE.write_text(baue_ics(events), encoding="utf-8", newline="")
+    import partner_termine  # Partner-Termine (z. B. IHK) mit in diesen Feed
+    zusatz = partner_termine.vevents(partner_termine.TERMINE, heute)
+    AUSGABE.write_text(baue_ics(events, zusatz), encoding="utf-8", newline="")
     print(f"\n{len(events)} Termine in {AUSGABE} geschrieben.")
     return 0
 

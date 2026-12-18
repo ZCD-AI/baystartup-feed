@@ -86,14 +86,10 @@ def _zeit(datum: str, uhr: str) -> dt.datetime:
     return dt.datetime.combine(dt.date.fromisoformat(datum), dt.time.fromisoformat(uhr), TZ)
 
 
-def baue_ics(termine: list[dict], heute: dt.date) -> str:
+def vevents(termine: list[dict], heute: dt.date) -> list[str]:
+    """VEVENT-Zeilen (ungefaltet) fuer alle kommenden Termine."""
     now = dt.datetime.now(dt.timezone.utc).strftime("%Y%m%dT%H%M%SZ")
-    z = [
-        "BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Zukunft.Coburg.Digital//Partner-Termine//DE",
-        "CALSCALE:GREGORIAN", "METHOD:PUBLISH", f"X-WR-CALNAME:{esc(KALENDERNAME)}",
-        "X-WR-TIMEZONE:Europe/Berlin", "REFRESH-INTERVAL;VALUE=DURATION:PT12H",
-        "X-PUBLISHED-TTL:PT12H",
-    ]
+    z = []
     for t in sorted(termine, key=lambda t: (t["datum"], t["von"])):
         if dt.date.fromisoformat(t["datum"]) < heute:
             continue
@@ -104,6 +100,17 @@ def baue_ics(termine: list[dict], heute: dt.date) -> str:
               f"SUMMARY:{esc(t['titel'])}", f"LOCATION:{esc(t['ort'])}",
               f"DESCRIPTION:{esc(beschreibung)}", f"URL:{t['link']}",
               f"CATEGORIES:{esc(t['kategorien'])}", "END:VEVENT"]
+    return z
+
+
+def baue_ics(termine: list[dict], heute: dt.date) -> str:
+    z = [
+        "BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Zukunft.Coburg.Digital//Partner-Termine//DE",
+        "CALSCALE:GREGORIAN", "METHOD:PUBLISH", f"X-WR-CALNAME:{esc(KALENDERNAME)}",
+        "X-WR-TIMEZONE:Europe/Berlin", "REFRESH-INTERVAL;VALUE=DURATION:PT12H",
+        "X-PUBLISHED-TTL:PT12H",
+    ]
+    z += vevents(termine, heute)
     z.append("END:VCALENDAR")
     return "\r\n".join(fold(l) for l in z) + "\r\n"
 
