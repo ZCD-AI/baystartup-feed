@@ -36,6 +36,7 @@ jobs:
         run: python baystartup_feed.py
 
       - name: Aenderungen speichern
+        if: always()
         run: |
           date -u +"%Y-%m-%dT%H:%M:%SZ" > docs/zuletzt-aktualisiert.txt
           git config user.name  "zcd-feed-bot"
