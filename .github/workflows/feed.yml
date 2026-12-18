@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["baystartup_feed.py"]
+    paths: ["baystartup_feed.py", "partner_termine.py"]
 
 permissions:
   contents: write
@@ -28,6 +28,9 @@ jobs:
 
       - name: Tests
         run: python -m unittest discover tests
+
+      - name: Partner-Termine erzeugen
+        run: python partner_termine.py
 
       - name: Feed erzeugen
         run: python baystartup_feed.py

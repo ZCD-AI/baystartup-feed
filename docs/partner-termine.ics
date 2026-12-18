@@ -1,0 +1,126 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Zukunft.Coburg.Digital//Partner-Termine//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Partner-Termine für das ZCD-Netzwerk
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:ihk-aim-info-20270202@zcd.digital
+DTSTAMP:20261218T101635Z
+DTSTART:20270202T110000Z
+DTEND:20270202T120000Z
+SUMMARY:Info-Session: AI Innovation Manager (IHK)
+LOCATION:Hybrid: Online (Zoom) oder Alte Kühlhalle\, Schlachthofstr. 1\, 9
+ 6450 Coburg
+DESCRIPTION:Kostenlose Info-Session der IHK zu Coburg zum Zertifikatslehrga
+ ng AI Innovation Manager (IHK): Inhalte\, Ablauf und Mehrwert für dein Un
+ ternehmen\, danach offene Fragerunde.\n\nHybrid: online via Zoom oder vor 
+ Ort in der Alten Kühlhalle\, Schlachthofstr. 1\, 96450 Coburg.\nAnmeldung
+  über die IHK zu Coburg (bis zum Vortag)\, dort gibt es auch den Zoom-Lin
+ k.\n\nMehr zum Lehrgang: https://zcd.digital/ai-innovation-manager\n\nVera
+ nstalter: IHK zu Coburg\nInfos & Anmeldung: https://www.ihk.de/coburg/syst
+ em/veranstaltungssuche/vstdetail-antrago/5874724/13879?terminId=13879
+URL:https://www.ihk.de/coburg/system/veranstaltungssuche/vstdetail-antrago/
+ 5874724/13879?terminId=13879
+CATEGORIES:IHK\,Hybrid
+END:VEVENT
+BEGIN:VEVENT
+UID:ihk-aim-info-20270209@zcd.digital
+DTSTAMP:20261218T101635Z
+DTSTART:20270209T160000Z
+DTEND:20270209T170000Z
+SUMMARY:Info-Session: AI Innovation Manager (IHK)
+LOCATION:Hybrid: Online (Zoom) oder Alte Kühlhalle\, Schlachthofstr. 1\, 9
+ 6450 Coburg
+DESCRIPTION:Kostenlose Info-Session der IHK zu Coburg zum Zertifikatslehrga
+ ng AI Innovation Manager (IHK): Inhalte\, Ablauf und Mehrwert für dein Un
+ ternehmen\, danach offene Fragerunde.\n\nHybrid: online via Zoom oder vor 
+ Ort in der Alten Kühlhalle\, Schlachthofstr. 1\, 96450 Coburg.\nAnmeldung
+  über die IHK zu Coburg (bis zum Vortag)\, dort gibt es auch den Zoom-Lin
+ k.\n\nMehr zum Lehrgang: https://zcd.digital/ai-innovation-manager\n\nVera
+ nstalter: IHK zu Coburg\nInfos & Anmeldung: https://www.ihk.de/coburg/syst
+ em/veranstaltungssuche/vstdetail-antrago/5874724/13880?terminId=13880
+URL:https://www.ihk.de/coburg/system/veranstaltungssuche/vstdetail-antrago/
+ 5874724/13880?terminId=13880
+CATEGORIES:IHK\,Hybrid
+END:VEVENT
+BEGIN:VEVENT
+UID:ihk-aim-info-20270216@zcd.digital
+DTSTAMP:20261218T101635Z
+DTSTART:20270216T110000Z
+DTEND:20270216T120000Z
+SUMMARY:Info-Session: AI Innovation Manager (IHK)
+LOCATION:Hybrid: Online (Zoom) oder Alte Kühlhalle\, Schlachthofstr. 1\, 9
+ 6450 Coburg
+DESCRIPTION:Kostenlose Info-Session der IHK zu Coburg zum Zertifikatslehrga
+ ng AI Innovation Manager (IHK): Inhalte\, Ablauf und Mehrwert für dein Un
+ ternehmen\, danach offene Fragerunde.\n\nHybrid: online via Zoom oder vor 
+ Ort in der Alten Kühlhalle\, Schlachthofstr. 1\, 96450 Coburg.\nAnmeldung
+  über die IHK zu Coburg (bis zum Vortag)\, dort gibt es auch den Zoom-Lin
+ k.\n\nMehr zum Lehrgang: https://zcd.digital/ai-innovation-manager\n\nVera
+ nstalter: IHK zu Coburg\nInfos & Anmeldung: https://www.ihk.de/coburg/syst
+ em/veranstaltungssuche/vstdetail-antrago/5874724/13879?terminId=13879
+URL:https://www.ihk.de/coburg/system/veranstaltungssuche/vstdetail-antrago/
+ 5874724/13879?terminId=13879
+CATEGORIES:IHK\,Hybrid
+END:VEVENT
+BEGIN:VEVENT
+UID:ihk-aim-info-20270223@zcd.digital
+DTSTAMP:20261218T101635Z
+DTSTART:20270223T160000Z
+DTEND:20270223T170000Z
+SUMMARY:Info-Session: AI Innovation Manager (IHK)
+LOCATION:Hybrid: Online (Zoom) oder Alte Kühlhalle\, Schlachthofstr. 1\, 9
+ 6450 Coburg
+DESCRIPTION:Kostenlose Info-Session der IHK zu Coburg zum Zertifikatslehrga
+ ng AI Innovation Manager (IHK): Inhalte\, Ablauf und Mehrwert für dein Un
+ ternehmen\, danach offene Fragerunde.\n\nHybrid: online via Zoom oder vor 
+ Ort in der Alten Kühlhalle\, Schlachthofstr. 1\, 96450 Coburg.\nAnmeldung
+  über die IHK zu Coburg (bis zum Vortag)\, dort gibt es auch den Zoom-Lin
+ k.\n\nMehr zum Lehrgang: https://zcd.digital/ai-innovation-manager\n\nVera
+ nstalter: IHK zu Coburg\nInfos & Anmeldung: https://www.ihk.de/coburg/syst
+ em/veranstaltungssuche/vstdetail-antrago/5874724/13882?terminId=13882
+URL:https://www.ihk.de/coburg/system/veranstaltungssuche/vstdetail-antrago/
+ 5874724/13882?terminId=13882
+CATEGORIES:IHK\,Hybrid
+END:VEVENT
+BEGIN:VEVENT
+UID:ihk-aim-kurs-2027-q2@zcd.digital
+DTSTAMP:20261218T101635Z
+DTSTART:20270406T143000Z
+DTEND:20270406T160000Z
+SUMMARY:Start: AI Innovation Manager (IHK) – Durchgang Frühjahr
+LOCATION:IHK zu Coburg\, Schloßplatz 5\, 96450 Coburg
+DESCRIPTION:Auftakt des IHK-Zertifikatslehrgangs AI Innovation Manager (IHK
+ )\, vor Ort in der IHK zu Coburg.\n\nZeitraum: 06.04. – 08.07.2027. Live
+ -Sessions online\, dienstags 16:30 – 18:00 Uhr.\nWorkshop-Tage in der Di
+ gitalen Manufaktur Rödental (freitags\, 9 – 17 Uhr): 14.05. und 25.06.2
+ 027.\nPräsentation der Projektarbeiten in der IHK zu Coburg: 06./08.07.20
+ 27.\n2.900 € pro Teilnehmer:in\, Buchung über die IHK zu Coburg.\n\nVer
+ anstalter: IHK zu Coburg\nInfos & Anmeldung: https://zcd.digital/ai-innova
+ tion-manager#termine
+URL:https://zcd.digital/ai-innovation-manager#termine
+CATEGORIES:IHK\,Weiterbildung
+END:VEVENT
+BEGIN:VEVENT
+UID:ihk-aim-kurs-2027-q4@zcd.digital
+DTSTAMP:20261218T101635Z
+DTSTART:20271005T143000Z
+DTEND:20271005T160000Z
+SUMMARY:Start: AI Innovation Manager (IHK) – Durchgang Herbst
+LOCATION:IHK zu Coburg\, Schloßplatz 5\, 96450 Coburg
+DESCRIPTION:Auftakt des IHK-Zertifikatslehrgangs AI Innovation Manager (IHK
+ )\, vor Ort in der IHK zu Coburg.\n\nZeitraum: 05.10. – 15.12.2027. Live
+ -Sessions online\, dienstags 16:30 – 18:00 Uhr.\nWorkshop-Tage in der Di
+ gitalen Manufaktur Rödental (freitags\, 9 – 17 Uhr): 12.11. und 10.12.2
+ 027.\nPräsentation der Projektarbeiten in der IHK zu Coburg: 14./15.12.20
+ 27.\n2.900 € pro Teilnehmer:in\, Buchung über die IHK zu Coburg.\n\nVer
+ anstalter: IHK zu Coburg\nInfos & Anmeldung: https://zcd.digital/ai-innova
+ tion-manager#termine
+URL:https://zcd.digital/ai-innovation-manager#termine
+CATEGORIES:IHK\,Weiterbildung
+END:VEVENT
+END:VCALENDAR

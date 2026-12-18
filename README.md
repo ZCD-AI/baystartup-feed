@@ -42,3 +42,16 @@ läuft das Update automatisch.
 - Wenn BayStartUP seine Website umbaut, kann der Abruf fehlschlagen. GitHub schickt dann eine
   E-Mail. Der zuletzt erzeugte Feed bleibt so lange erhalten.
 - `docs/zuletzt-aktualisiert.txt` zeigt den letzten erfolgreichen Lauf.
+
+## Partner-Termine (z. B. IHK)
+
+Für einzelne Termine von Partnern, die im ZCD-Kalender erscheinen sollen, aber kein eigenes
+ZCD-Event sind (keine Eventbrite-Anmeldung). Die Termine stehen von Hand in `partner_termine.py`
+in der Liste `TERMINE`. Jeder Termin verlinkt auf die Anmeldeseite des Partners.
+
+- **Neuen Termin eintragen:** in `partner_termine.py` einen Block in `TERMINE` kopieren und
+  Datum, Uhrzeit, Titel und Link anpassen. Die `id` muss eindeutig sein. Nach dem Speichern
+  („Commit changes“) läuft das Update automatisch.
+- Vergangene Termine fallen beim täglichen Lauf automatisch aus dem Feed.
+- Feed-Adresse: `https://zcd-ai.github.io/baystartup-feed/partner-termine.ics`
+  (in EventsCalendar.co als eigene iCal-Quelle eingebunden, Kategorie „IHK“ bzw. „Partner“).
