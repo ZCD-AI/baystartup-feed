@@ -53,5 +53,7 @@ in der Liste `TERMINE`. Jeder Termin verlinkt auf die Anmeldeseite des Partners.
   Datum, Uhrzeit, Titel und Link anpassen. Die `id` muss eindeutig sein. Nach dem Speichern
   („Commit changes“) läuft das Update automatisch.
 - Vergangene Termine fallen beim täglichen Lauf automatisch aus dem Feed.
-- Feed-Adresse: `https://zcd-ai.github.io/baystartup-feed/partner-termine.ics`
-  (in EventsCalendar.co als eigene iCal-Quelle eingebunden, Kategorie „IHK“ bzw. „Partner“).
+- Die Partner-Termine werden automatisch mit in `baystartup.ics` geschrieben. Diesen Feed ruft
+  EventsCalendar.co bereits ab, es ist also keine zusätzliche Quelle nötig. (Eine eigene Quelle mit
+  `partner-termine.ics` wurde von EventsCalendar nicht eingelesen und ist deshalb wieder entfernt.)
+- Zusätzlich gibt es den Partner-Feed einzeln: `https://zcd-ai.github.io/baystartup-feed/partner-termine.ics`
